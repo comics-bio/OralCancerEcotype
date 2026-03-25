@@ -113,6 +113,10 @@ build_phylo_tree <- function(cnv_sorted) {
 # =============================
 # Helper: CNV heatmap with chromosome annotation
 # =============================
+#' @param cnv_sorted data.frame
+#' @param col_order  optional character vector to reorder columns
+#' @param filename   output PDF path
+#' @param width, height  PDF dimensions
 plot_cnv_heatmap <- function(cnv_sorted, col_order = NULL,
                               filename, width, height) {
 
@@ -166,6 +170,9 @@ plot_cnv_heatmap <- function(cnv_sorted, col_order = NULL,
 # =============================
 # Helper: Paired ecotype boxplot (IE/FE × OL/CA)
 # =============================
+#' @param data  data.frame with columns: group (factor), pair_id, and y_col
+#' @param y_col character, column name for y-axis
+#' @param ylab  character, y-axis label
 plot_paired_et_boxplot <- function(data, y_col, ylab) {
 
   fill_cols <- c("IE_OL" = "#E3B1AF", "IE_CA" = "#8E2F40",
@@ -194,6 +201,9 @@ plot_paired_et_boxplot <- function(data, y_col, ylab) {
 # =============================
 # Helper: TCGA ecotype boxplot (IE-like vs FE-like)
 # =============================
+#' @param data  data.frame with columns: et_type and y_col
+#' @param y_col character, column name for y-axis
+#' @param ylab  character, y-axis label
 plot_et_boxplot_tcga <- function(data, y_col, ylab) {
 
   fill_cols <- c("IE-like" = "#8E2F40", "FE-like" = "#EDAB47")
