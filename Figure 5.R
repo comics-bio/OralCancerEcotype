@@ -61,7 +61,7 @@
 #         $maf          - MAF object (maftools::read.maf output)
 #         $genes        - character vector of gene names to plot
 #         $sample_order - character vector of sample barcodes (IE first, then FE)
-#
+##
 
 library(dplyr)
 library(tidyr)
