@@ -4,7 +4,7 @@
 # Required input files:
 #
 #   ./data/mouse_tumor_volume_ko.rds :
-#       tumor_vol_ko    - data.frame (long format, pre-processed)
+#       tumor_vol_ko    - data.frame 
 #                         columns:
 #                           cohort  - character, treatment group
 #                           Days    - numeric, time point
@@ -15,29 +15,14 @@
 #       scRNA           - Seurat object (mouse MOC2 experiment)
 #                         metadata columns:
 #                           cell_type   - factor, cell type annotation
-#                                         levels: Epithelial, Endothelial, Fibroblasts,
-#                                                 T_cells, Macrophages, Neutrophils
 #                           orig.ident  - factor, sample identity
 #                         reductions: umap
 #
 #   ./data/mouse_epi_scrna_scored.rds :
-#       epi_scrna_scored - Seurat object (epithelial subset, pre-scored)
+#       epi_scrna_scored - Seurat object (epithelial subset)
 #                          metadata columns:
 #                            orig.ident - factor, sample identity
-#                            Module score columns (pre-computed via AddModuleScore):
-#                              gobp_mhc.i_presentation, gobp_mhc.ii_presentation,
-#                              hallmark_apoptosis, hallmark_angiogenesis,
-#                              hallmark_complement,
-#                              hallmark_epithelial_mesenchymal_transition,
-#                              hallmark_glycolysis, hallmark_hypoxia,
-#                              hallmark_interferon_gamma_response,
-#                              hallmark_interferon_alpha_response,
-#                              hallmark_inflammatory_response,
-#                              hallmark_tgf_beta_signaling,
-#                              hallmark_tnfa_signaling_via_nfkb,
-#                              hallmark_unfolded_protein_response,
-#                              hallmark_dna_repair, hallmark_g2m_checkpoint,
-#                              hallmark_oxidative_phosphorylation
+#                            Function score columns (AddModuleScore):
 #
 #   ./data/mouse_macrophage_scrna.rds :
 #       mycell_scrna    - Seurat object (macrophage subset)
@@ -52,7 +37,6 @@
 #       tumor_vol_anti  - data.frame (long format, pre-processed)
 #                         columns:
 #                           cohort    - factor, treatment group
-#                                       levels: CTL, Anti-Fn14, Anti-PD1, Anti-Fn14+PD1
 #                           Days      - factor, time point
 #                           mean_size - numeric, mean tumor volume
 #                           sd_size   - numeric, SD of tumor volume
